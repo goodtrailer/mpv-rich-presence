@@ -13,6 +13,8 @@
 //
 // You should have received a copy of the GNU Affero General Public License
 // along with mpv-rich-presence. If not, see <https://www.gnu.org/licenses/>.
+//
+// Additional permissions under section 7 apply. See LICENSE.EXCEPTION for more.
 
 #include "mpv_rich_presence/mpv_utils.hpp"
 
